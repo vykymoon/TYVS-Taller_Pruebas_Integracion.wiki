@@ -40,10 +40,9 @@ esta prueba deliberada:
    la respuesta ya no coincidía con lo pactado por el consumidor.
 4. Se revirtió el cambio y se confirmó que el build volvía a verde.
 
-<img width="1250" height="476" alt="Screenshot 2026-09-13 205127" src="https://github.com/user-attachments/assets/fa408c99-54a0-4f5d-90c7-62ecb879e2ab" />
-
 <img width="1439" height="189" alt="Screenshot 2026-09-13 205725" src="https://github.com/user-attachments/assets/ddc55bc2-b312-4e40-a779-e81627f48d48" />
 
+<img width="1250" height="476" alt="Screenshot 2026-09-13 205127" src="https://github.com/user-attachments/assets/fa408c99-54a0-4f5d-90c7-62ecb879e2ab" />
 
 ## Por qué esto importa
 
