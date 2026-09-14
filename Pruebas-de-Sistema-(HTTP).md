@@ -43,5 +43,5 @@ códigos HTTP apropiados:
 
 ## Evidencia de ejecución
 
-[PEGAR CAPTURA AQUÍ: log de terminal mostrando "Tests run: 7, Failures: 0" de RegistryControllerIT]
 
+<img width="1224" height="102" alt="Screenshot 2026-09-13 204550" src="https://github.com/user-attachments/assets/d8847bb0-3c25-4472-939f-f982943e736f" />
