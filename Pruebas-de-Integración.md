@@ -25,7 +25,6 @@ real en la base de datos, no solo que se llamó a un método.
 Cada clase de prueba usa su **propia base de datos H2** con un nombre único
 (`regdb_usecase_it`), distinto al que usa `RegistryControllerIT`
 (`regdb_ctrl_it`). Esto es necesario porque H2 con `DB_CLOSE_DELAY=-1`
-<img width="1163" height="40" alt="Screenshot 2026-09-13 203807" src="https://github.com/user-attachments/assets/222e4f86-c761-469d-9464-6056e28c459d" />
 
 sobrevive mientras viva la JVM, y Surefire/Failsafe reutilizan la JVM entre
 clases de prueba — sin nombres distintos, un id insertado en una clase
