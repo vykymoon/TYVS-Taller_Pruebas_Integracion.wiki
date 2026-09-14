@@ -1,6 +1,6 @@
 # Bases de Datos Reales con Testcontainers
 
-Clase: [`RegistryRepositoryPostgresIT.java`](https://github.com/TU-USUARIO/TYVS-Taller_Pruebas_Integracion/blob/master/registraduria/src/test/java/edu/unisabana/tyvs/registry/infrastructure/persistence/RegistryRepositoryPostgresIT.java)
+Clase: [`RegistryRepositoryPostgresIT.java`](https://github.com/vykymoon/TYVS-Taller_Pruebas_Integracion/blob/master/registraduria/src/test/java/edu/unisabana/tyvs/registry/infrastructure/persistence/RegistryRepositoryPostgresIT.java)
 
 ## Qué prueba
 
@@ -57,7 +57,7 @@ versión de API explícitamente en
 api.version=1.44
 ```
 
-Ver detalle completo en el [Defecto 02](https://github.com/TU-USUARIO/TYVS-Taller_Pruebas_Integracion/blob/master/defectos.md).
+Ver detalle completo en el [Defecto 02](https://github.com/vykymoon/TYVS-Taller_Pruebas_Integracion/blob/master/defectos.md).
 
 ## Evidencia de ejecución
 

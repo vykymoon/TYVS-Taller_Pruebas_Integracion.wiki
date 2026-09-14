@@ -1,6 +1,6 @@
 # Pruebas de Sistema (Caja Negra vía HTTP)
 
-Clase: [`RegistryControllerIT.java`](https://github.com/TU-USUARIO/TYVS-Taller_Pruebas_Integracion/blob/master/registraduria/src/test/java/edu/unisabana/tyvs/registry/delivery/rest/RegistryControllerIT.java)
+Clase: [`RegistryControllerIT.java`](https://github.com/vykymoon/TYVS-Taller_Pruebas_Integracion/blob/master/registraduria/src/test/java/edu/unisabana/tyvs/registry/delivery/rest/RegistryControllerIT.java)
 
 ## Qué prueba
 
@@ -27,7 +27,7 @@ Se agregaron anotaciones de validación (`@NotNull`, `@NotBlank`,
 requirió cambiar los campos `id` y `age` de `int` primitivo a `Integer`
 (objeto): un `int` nunca puede ser `null`, así que un campo faltante en el
 JSON se convertía silenciosamente en `0` en lugar de ser rechazado. Ver el
-detalle completo en el [Defecto 01](https://github.com/TU-USUARIO/TYVS-Taller_Pruebas_Integracion/blob/master/defectos.md).
+detalle completo en el [Defecto 01](https://github.com/vykymoon/TYVS-Taller_Pruebas_Integracion/blob/master/defectos.md).
 
 ## Manejo centralizado de errores
 

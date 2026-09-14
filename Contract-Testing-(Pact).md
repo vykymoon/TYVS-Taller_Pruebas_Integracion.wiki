@@ -1,7 +1,7 @@
 # Contract Testing con Pact
 
-Consumidor: [`CertificadoServicePactTest.java`](https://github.com/TU-USUARIO/TYVS-Taller_Pruebas_Integracion/blob/master/registraduria/src/test/java/edu/unisabana/tyvs/certificados/CertificadoServicePactTest.java)
-Proveedor: [`RegistraduriaProviderPactIT.java`](https://github.com/TU-USUARIO/TYVS-Taller_Pruebas_Integracion/blob/master/registraduria/src/test/java/edu/unisabana/tyvs/registry/delivery/rest/RegistraduriaProviderPactIT.java)
+Consumidor: [`CertificadoServicePactTest.java`](https://github.com/vykymoon/TYVS-Taller_Pruebas_Integracion/blob/master/registraduria/src/test/java/edu/unisabana/tyvs/certificados/CertificadoServicePactTest.java)
+Proveedor: [`RegistraduriaProviderPactIT.java`](https://github.com/vykymoon/TYVS-Taller_Pruebas_Integracion/blob/master/registraduria/src/test/java/edu/unisabana/tyvs/registry/delivery/rest/RegistraduriaProviderPactIT.java)
 
 ## Qué es y por qué se usa
 

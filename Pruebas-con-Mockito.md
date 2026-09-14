@@ -1,6 +1,6 @@
 # Pruebas Unitarias con Mockito
 
-Clase: [`RegistryWithMockTest.java`](https://github.com/TU-USUARIO/TYVS-Taller_Pruebas_Integracion/blob/master/registraduria/src/test/java/edu/unisabana/tyvs/registry/application/usecase/RegistryWithMockTest.java)
+Clase: [`RegistryWithMockTest.java`](https://github.com/vykymoon/TYVS-Taller_Pruebas_Integracion/blob/master/registraduria/src/test/java/edu/unisabana/tyvs/registry/application/usecase/RegistryWithMockTest.java)
 
 ## Qué prueba
 

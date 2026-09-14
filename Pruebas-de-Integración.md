@@ -1,6 +1,6 @@
 # Pruebas de Integración (H2)
 
-Clase: [`RegistryIT.java`](https://github.com/TU-USUARIO/TYVS-Taller_Pruebas_Integracion/blob/master/registraduria/src/test/java/edu/unisabana/tyvs/registry/application/usecase/RegistryIT.java)
+Clase: [`RegistryIT.java`](https://github.com/vykymoon/TYVS-Taller_Pruebas_Integracion/blob/master/registraduria/src/test/java/edu/unisabana/tyvs/registry/application/usecase/RegistryIT.java)
 
 ## Qué prueba
 
