@@ -33,7 +33,3 @@ Como `Registry` (el caso de uso) depende de la **interfaz**
 El código de producción (`Registry.java`) es exactamente el mismo en los
 tres casos — lo único que cambia es qué implementación del puerto se le
 entrega en cada prueba.
-
-## Diagrama
-
-┌─────────────────┐ ┌───────────────────────┐ ┌──────────────────────┐ │ delivery.rest │──────▶│ application.usecase │──────▶│ application.port.out │ │ RegistryController │ │ Registry │ │ RegistryRepositoryPort│ └─────────────────┘ └───────────────────────┘ └──────────┬───────────┘ │ implementado por │ ┌────────────▼─────────────┐ │ infrastructure.persistence │ │ RegistryRepository │ │ (H2 o PostgreSQL real) │ └────────────────────────────┘
