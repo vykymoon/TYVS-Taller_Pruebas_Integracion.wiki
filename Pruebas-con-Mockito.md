@@ -42,4 +42,5 @@ colaboró correctamente con su dependencia.
 
 ## Evidencia de ejecución
 
-<img width="1122" height="446" alt="Screenshot 2026-09-13 204044" src="https://github.com/user-attachments/assets/4b470893-3172-45a3-ba4f-103483225300" />
+
+<img width="1823" height="130" alt="Screenshot 2026-09-13 204409" src="https://github.com/user-attachments/assets/ed42069c-c9f4-4a95-bf6a-21005290e2bf" />
