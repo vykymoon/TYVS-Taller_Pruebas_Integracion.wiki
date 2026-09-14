@@ -47,9 +47,10 @@ incluida en el análisis de cobertura de forma significativa porque es
 código de arranque de Spring Boot, no lógica de negocio.
 
 ## Evidencia
-<img width="1916" height="328" alt="image" src="https://github.com/user-attachments/assets/cb5593ef-5d99-4b74-a30a-b70dcc9031d5" />
+
+<img width="1918" height="337" alt="image" src="https://github.com/user-attachments/assets/5cd601fc-e5a6-40a7-8e9f-17bf44930d02" />
+
+<img width="1355" height="317" alt="image" src="https://github.com/user-attachments/assets/958e46ba-0ed8-401f-8ae7-fa246563f7d9" />
 
 
-[PEGAR CAPTURA AQUÍ: captura de jacoco-it/index.html (solo integración)]
-
-[PEGAR CAPTURA AQUÍ: captura de jacoco-merged/index.html (combinado — la más importante)]
+<img width="1916" height="335" alt="image" src="https://github.com/user-attachments/assets/15accff9-38ed-4838-b326-dbd3149e791a" />
