@@ -24,15 +24,3 @@ servicios (Pact) y pruebas de sistema de extremo a extremo por HTTP.
 
 - Victor Andres Luna 
 
-## Enlaces rápidos
-
-- [Repositorio en GitHub](https://github.com/TU-USUARIO/TYVS-Taller_Pruebas_Integracion)
-- [Tipos de Pruebas](../../wiki/Tipos-de-Pruebas)
-- [Arquitectura Limpia](../../wiki/Arquitectura-Limpia)
-- [Pruebas de Integración](../../wiki/Pruebas-de-Integracion)
-- [Pruebas con Mockito](../../wiki/Pruebas-con-Mockito)
-- [Pruebas de Sistema (HTTP)](../../wiki/Pruebas-de-Sistema)
-- [Testcontainers](../../wiki/Testcontainers)
-- [Contract Testing (Pact)](../../wiki/Contract-Testing)
-- [Resultados de Cobertura](../../wiki/Resultados)
-- [Conclusiones Técnicas](../../wiki/Conclusiones)
